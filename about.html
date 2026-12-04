@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="sos.css">
+    <title>Styled On Screen | About &amp; Suggest</title>
+</head>
+<body>
+    <div id="wrapper">
+        <header id="home">
+            <div class="brand">
+                <h1>Styled On Screen</h1>
+                <p>Where iconic characters meet iconic style.</p>
+            </div>
+            <div class="logo-placeholder">
+                <img src="sos-logo.png" alt="Styled On Screen logo">
+            </div>
+        </header>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="movies.html">Movies</a></li>
+                <li><a href="television.html">Television</a></li>
+                <li><a href="about.html" aria-current="page">About &amp; Suggest</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="about about-page panel" aria-labelledby="about-title">
+                <div class="about-copy">
+                    <h2 id="about-title">About Styled On Screen</h2>
+                    <p>Fashion on screen does more than dress a character. It can reveal personality, establish a time or place, communicate change, and create looks that continue to influence fashion long after the credits roll. Styled on Screen explores memorable costumes from movies and television by looking at their aesthetic, creators, role within the story, and impact beyond the screen.</p>
+                    <h3>Why Costume Matters</h3>
+                    <p>From Cher Horowitz’s yellow plaid to Wednesday Addams’ gothic ball gown, clothing can become inseparable from the characters who wear it. Styled On Screen highlights the creative decisions behind these moments and celebrates costume design as an important part of visual storytelling.</p>
+                    <p>Interested in learning more about the profession? Explore the <a href="https://costumedesignersguild.com/">Costume Designers Guild</a> to discover more about costume designers and their work.</p>
+                </div>
+            </section>
+
+            <section class="about about-page panel fashion-video" aria-labelledby="fashion-title">
+                <div class="about-copy">
+                    <h2 id="fashion-title">Fashion on Screen</h2>
+                    <p>Costume is more than what a character wears. Hear from Emmy-nominated costume designer <strong>Michelle R. Cole</strong> as she discusses her experience working in costume design for film and television and the creative process behind bringing characters to life through clothing.</p>
+                    <figure class="fashion-video-frame">
+                        <video controls preload="metadata" width="720" height="900">
+                            <source src="costume-designer-interview.mp4" type="video/mp4">
+                            Your browser does not support HTML5 video.
+                        </video>
+                        <figcaption>Video source: Costume designer interview provided for Styled On Screen.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="featured panel styles-guide" aria-labelledby="styles-title">
+                <h2 id="styles-title">Understanding the Styles</h2>
+                <p>Not sure what an aesthetic means? Here are some of the styles you’ll see throughout Styled on Screen.</p>
+                <div class="styles-table-wrapper">
+                    <table class="styles-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Style/Aesthetic</th>
+                                <th scope="col">Key Characteristics</th>
+                                <th scope="col">Example On Screen</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Preppy</td>
+                                <td>Plaid, tailoring, polished layers, and classic pieces</td>
+                                <td>Cher Horowitz — <em>Clueless</em></td>
+                            </tr>
+                            <tr>
+                                <td>Avant-Garde</td>
+                                <td>Experimental silhouettes, dramatic proportions, and unconventional details</td>
+                                <td>Effie Trinket — <em>The Hunger Games</em></td>
+                            </tr>
+                            <tr>
+                                <td>Punk</td>
+                                <td>Rebellious styling, bold details, and unconventional pieces</td>
+                                <td>Cruella — <em>Cruella</em></td>
+                            </tr>
+                            <tr>
+                                <td>Gothic</td>
+                                <td>Dark colors, dramatic details, and romantic influences</td>
+                                <td>Wednesday Addams — <em>Wednesday</em></td>
+                            </tr>
+                            <tr>
+                                <td>Romantic</td>
+                                <td>Soft silhouettes, delicate fabrics, and flowing shapes</td>
+                                <td>The March Sisters — <em>Little Women</em></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="featured panel suggestion-form-section" aria-labelledby="suggest-title">
+                <h2 id="suggest-title">Suggest a Look</h2>
+                <p class="suggestion-form-intro">Have a memorable on-screen look in mind? Suggest a character or outfit you would like to see added to Styled on Screen.</p>
+                <form class="suggestion-form" action="#">
+                    <div class="suggestion-form-field">
+                        <label for="character-name">Character Name</label>
+                        <input id="character-name" name="character-name" type="text" required>
+                    </div>
+                    <div class="suggestion-form-field">
+                        <label for="movie-or-show">Movie or TV Show</label>
+                        <input id="movie-or-show" name="movie-or-show" type="text" required>
+                    </div>
+                    <div class="suggestion-form-field">
+                        <label for="specific-look">Specific Look / Outfit</label>
+                        <input id="specific-look" name="specific-look" type="text" required>
+                    </div>
+                    <div class="suggestion-form-field">
+                        <label for="why-featured">Why should this look be featured?</label>
+                        <textarea id="why-featured" name="why-featured" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <nav aria-label="Footer navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="movies.html">Movies</a></li>
+                    <li><a href="television.html">Television</a></li>
+                    <li><a href="about.html" aria-current="page">About &amp; Suggest</a></li>
+                    <li><a href="mailto:ajhulber@asu.edu">Email / Contact</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">Copyright &copy; 2026 Styled On Screen</p>
+        </footer>
+    </div>
+</body>
+</html>

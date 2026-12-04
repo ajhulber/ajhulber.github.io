@@ -144,6 +144,10 @@ main {
     padding: 35px 40px;
 }
 
+.about-page {
+    grid-template-columns: minmax(0, 1fr);
+}
+
 .about h2,
 .featured h2,
 .archive h2 {
@@ -170,6 +174,34 @@ main {
     line-height: 1.65;
 }
 
+.about-copy h3 {
+    margin: 24px 0 10px clamp(0.5rem, 2vw, 1rem);
+    font-size: 1.15rem;
+    text-transform: uppercase;
+}
+
+.fashion-video-frame {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.fashion-video-frame video {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    border: 2px solid #111111;
+    background-color: #111111;
+}
+
+.fashion-video-frame figcaption {
+    margin-top: 0.5rem;
+    color: #555555;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
 .featured-image {
     width: 100%;
     margin: 0;
@@ -192,6 +224,101 @@ main {
 
 .featured {
     padding: 35px 40px;
+}
+
+.styles-guide > p {
+    margin: 0 0 18px;
+    font-size: 1.1rem;
+    line-height: 1.65;
+}
+
+.styles-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.styles-table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.styles-table th,
+.styles-table td {
+    padding: 12px 14px;
+    border: 1px solid #1C1C1C;
+    text-align: left;
+    vertical-align: top;
+}
+
+.styles-table th {
+    background-color: #1C1C1C;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.styles-table tbody tr:nth-child(even) {
+    background-color: #F7F5F0;
+}
+
+.suggestion-form-intro {
+    margin: 0 0 18px;
+    font-size: 1.1rem;
+    line-height: 1.65;
+}
+
+.suggestion-form {
+    display: grid;
+    gap: 18px;
+    width: 100%;
+    max-width: 860px;
+}
+
+.suggestion-form-field {
+    display: grid;
+    gap: 7px;
+}
+
+.suggestion-form label {
+    font-weight: 700;
+}
+
+.suggestion-form input,
+.suggestion-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #1C1C1C;
+    border-radius: 0;
+    background-color: #ffffff;
+    color: #111111;
+    font: inherit;
+}
+
+.suggestion-form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.suggestion-form button {
+    justify-self: start;
+    min-height: 48px;
+    padding: 12px 24px;
+    border: 2px solid #1C1C1C;
+    background-color: #1C1C1C;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.suggestion-form button:hover,
+.suggestion-form button:focus-visible {
+    background-color: #9A8878;
+    color: #111111;
 }
 
 .movies-panel,
